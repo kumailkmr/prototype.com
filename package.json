@@ -1,0 +1,34 @@
+{
+  "name": "kjcs-academy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node tests/browser-check.mjs",
+    "test:browser": "node tests/browser-check.mjs",
+    "test:interactions": "node tests/interaction-check.mjs",
+    "format": "prettier --write src tests package.json vite.config.js index.html"
+  },
+  "dependencies": {
+    "@fontsource/plus-jakarta-sans": "^5.2.6",
+    "lucide-react": "^0.468.0",
+    "motion": "^12.0.0",
+    "pdfjs-dist": "^5.0.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0",
+    "recharts": "^3.0.0",
+    "swiper": "^11.2.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0",
+    "@vitejs/plugin-react": "^4.4.0",
+    "prettier": "^3.10.2",
+    "vite": "^6.3.0"
+  }
+}
